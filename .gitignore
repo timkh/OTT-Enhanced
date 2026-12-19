@@ -1,0 +1,10 @@
+.sign/
+.settings/
+*.wgt
+*.p12
+*.pem
+*.key
+.signature*/
+author-signature.xml
+signature*.xml
+!/dist/OTT-Enhanced-1.4.1-unsigned.wgt
