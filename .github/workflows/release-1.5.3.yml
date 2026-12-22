@@ -2,7 +2,7 @@ name: Publish OTT Enhanced 1.5.3 Universal
 on:
   push:
     branches: [main]
-    paths: ['dist/OTT-Enhanced-1.5.3-Universal-unsigned.wgt']
+    paths: ['.github/workflows/release-1.5.3.yml']
 permissions:
   contents: write
 jobs:
@@ -11,7 +11,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Check out the release commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Verify the tested packages, publish and check the release
+        working-directory: dist
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -24,9 +29,6 @@ jobs:
             echo "Release v1.5.3 already exists"
             exit 0
           fi
-          for file in "$wgt" "$zip" SHA256SUMS; do
-            gh api "repos/$GH_REPO/contents/dist/$file?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > "$file"
-          done
           echo "66dd4d10758d6d65b492ca3470e216b4bd076e1b3002a5f50688a5555a9c1a3e  $wgt" | sha256sum -c -
           echo "84234a336dcda09747b5258d5d814c9b205fee24f84bad2f9f746698c140a33f  $zip" | sha256sum -c -
           sha256sum -c SHA256SUMS
