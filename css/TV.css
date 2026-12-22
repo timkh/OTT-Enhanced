@@ -135,7 +135,7 @@ body,body input{font-family:"Manrope Variable",Arial,sans-serif;font-weight:550;
 .css1r{font-size:1.21em!important;color:var(--mint)!important;font-weight:690}
 .css1t{font-size:1.27em!important;left:4.1em;right:3.8em;color:#e1eaf7!important}
 .css1s{font-size:1.09em!important;right:0;text-align:right;width:3.7em}
-#css1f{box-sizing:border-box;inset:.2em 0 0;border-radius:1.1em;background:url(tide.svg) center/cover no-repeat,linear-gradient(138deg,#192945,#103540);padding:4em 2.4em;font-size:1.65em!important;font-weight:720;line-height:1.4;overflow:hidden;overflow-wrap:anywhere}
+#css1f{box-sizing:border-box;top:.2em;right:0;bottom:0;left:0;border-radius:1.1em;background:url(tide.svg) center/cover no-repeat,linear-gradient(138deg,#192945,#103540);padding:4em 2.4em;font-size:1.65em!important;font-weight:720;line-height:1.4;overflow:hidden;overflow-wrap:anywhere}
 #css1f:after{content:"OK   ·   Открыть";display:block;font-size:.72em;color:var(--mint);margin-top:1.3em}
 #css1e[data-kind=channel] #css1f:after{content:"Телепрограмма недоступна   ·   OK для просмотра"}
 /* Expanded guide and the category strip. */

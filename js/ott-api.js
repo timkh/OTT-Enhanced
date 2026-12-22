@@ -25,7 +25,7 @@ window.OttRPC = (function(){
       finished=true;clearTimeout(timeout);
       status[slot]=method+' '+code;
       if(important&&code!=='OK'&&code!=='SESSION'){
-        show('OTT 1.4.1  •  '+status[slot]+'   |   '+status.time);
+        show('OTT 1.5.3  •  '+status[slot]+'   |   '+status.time);
       }else if(important&&code==='OK'&&notice)notice.hidden=true;
       done(reply||null)
     }

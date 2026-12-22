@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<widget xmlns:tizen="http://tizen.org/ns/widgets" xmlns="http://www.w3.org/ns/widgets" id="https://local.invalid/ott9/" version="1.4.1" height="1080" width="1920" viewmodes="fullscreen">
+<widget xmlns:tizen="http://tizen.org/ns/widgets" xmlns="http://www.w3.org/ns/widgets" id="https://local.invalid/ott153/" version="1.5.3" height="1080" width="1920" viewmodes="fullscreen">
     <access origin="*" subdomains="true"></access>
-    <tizen:application id="Ot9Live130.TizenOtt" package="Ot9Live130" required_version="9.0"/>
+    <tizen:application id="OtUni153TV.TizenOtt" package="OtUni153TV" required_version="5.5"/>
     <author href="https://ottplayer.tv" email="ottplayeriptv@gmail.com">OttPlayer</author>
     <content src="index.html"/>
     <feature name="http://tizen.org/feature/screen.size.all"/>
     <icon src="ott-enhanced.png" height="117" width="117"/>
     <tizen:metadata key="http://samsung.com/tv/metadata/prelaunch.support" value="false"/>
-    <name>OTT Enhanced</name>
+    <name>OTT Universal 1.5.3</name>
     <tizen:privilege name="http://tizen.org/privilege/application.launch"/>
     <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
     <tizen:privilege name="http://tizen.org/privilege/internet"/>

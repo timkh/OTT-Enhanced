@@ -1,0 +1,40 @@
+.ottLive,.ottLive *{box-sizing:border-box;font-family:'Manrope Variable',Arial,sans-serif;line-height:1.28;letter-spacing:normal;text-align:left}
+.ottLive{position:fixed;z-index:2147483644;left:2.6vw;top:3.8vh;height:92.4vh;width:39.7vw;padding:1.42vw 1.5vw 1.05vw;display:flex;flex-direction:column;background:var(--overlay,#101928f2);color:white;border:1px solid #ffffff25;border-radius:1.35vw;font-size:1.16vw;font-weight:550;box-shadow:0 1vw 3vw #0004;animation:olIn .18s ease-out}
+@keyframes olIn{from{transform:translateX(-1vw);opacity:0}}
+.ottLive .olHeader{display:flex;justify-content:space-between;align-items:center;padding:0 .34vw .84vw;}
+.olHeader strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:1.87vw;letter-spacing:-.055vw}
+.olHeader span,.olMeta{color:var(--bright,#63efce);font-weight:770;font-size:1.08vw;white-space:pre}
+.ottLive .olBody{flex:1;min-height:0;display:flex;flex-direction:column;}
+.ottLive .olRow,.ottLive .olOption{height:13.6%;flex-shrink:0;position:relative;display:flex;align-items:center;border-radius:.72vw;padding:.3vw .94vw .3vw .15vw}
+.ottLive .olOption{align-items:flex-start;justify-content:center;flex-direction:column;padding-left:1vw;}
+.ottLive .olFocus{background:var(--button,#185044);box-shadow:inset 0 0 0 .11vw var(--bright,#72edd2)}
+.ottLive .olNo{width:3.15vw;text-align:center;color:#c2d0e0;font-variant-numeric:tabular-nums;font-size:1vw}
+.ottLive .olLogo{height:2.7vw;width:2.7vw;object-fit:contain;flex-shrink:0}
+.ottLive .olText{min-width:0;flex:1}
+.ottLive .olChannel,.ottLive .olShow,.ottLive .olNext,.ottLive .olTitle{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;max-width:100%}
+.ottLive .olChannel{font-size:1.31vw;font-weight:760}
+.ottLive .olShow,.ottLive .olNext,.ottLive .olFooter{color:#c6d2e0;font-size:1.04vw;margin-top:.14vw}
+.ottLive .olFocus .olShow,.ottLive .olFocus .olNo{color:#eafaff}
+.ottLive .olMeter{width:4.7vw;background:#ffffff30;height:.25vw;border-radius:2vw;overflow:hidden}
+.ottLive .olMeter>div{background:var(--bright);height:100%}
+.ottLive .olDetail{height:7.78vw;border-top:1px solid #ffffff30;display:flex;align-items:center;padding:0 .35vw}
+.ottLive .olDetail>.olNext{white-space:normal;line-height:1.52}
+.ottLive .olPoster{height:6.2vw;width:5vw;border-radius:.45vw;object-fit:cover}
+.ottLive .olTitle{font-size:1.47vw;font-weight:790;margin:.29vw 0}
+.ottLive .olFooter{padding:.69vw .32vw .05vw;border-top:1px solid #ffffff25;white-space:pre;font-size:1.02vw}
+.ottLive .olKeys{position:absolute;background:var(--overlay);left:calc(100% + 1vw);top:0;width:38vw;border:1px solid #ffffff30;border-radius:1.35vw;padding:1.6vw}
+.olKeys strong{font-size:1.5vw;display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.ottLive .olGrid{margin:1vw 0;display:grid;grid-template-columns:repeat(8,1fr);grid-gap:.4vw}
+.olGrid span{font-size:1.46vw;font-weight:750;text-align:center;background:#ffffff12;line-height:3.5vw;border-radius:.42vw}
+.olGrid span:nth-child(n+43){color:var(--bright);font-size:1.2vw}
+.ottLive .olEmpty,.ottLive[data-mode=input] .olBody{padding:1vw}
+.ottLive[data-mode=input] .olNext{white-space:normal;line-height:1.55}
+.ottLive .olUrl{width:100%;margin-top:1vw;border:.1vw solid var(--bright);padding:.9vw;background:#111b26;color:white;border-radius:.6vw;font-size:1.18vw;user-select:text}
+
+/* Margin spacing works on Chromium 69 as well as current TV engines. */
+.ottLive .olHeader>span{margin-left:1vw}
+.ottLive .olBody>*+*{margin-top:.22vw}
+.ottLive .olRow>*+*{margin-left:.84vw}
+.ottLive .olOption>.olShow{margin-top:.28vw}
+.ottLive .olDetail>*+*{margin-left:.88vw}
+[data-ott-lite] .ottLive{animation:none;box-shadow:none}

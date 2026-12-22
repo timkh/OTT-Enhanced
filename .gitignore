@@ -7,4 +7,7 @@
 .signature*/
 author-signature.xml
 signature*.xml
+signed-*/
+__pycache__/
 !/dist/OTT-Enhanced-1.4.1-unsigned.wgt
+!/dist/OTT-Enhanced-1.5.3-Universal-unsigned.wgt
